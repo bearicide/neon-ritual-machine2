@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Neon Ritual Machine — Knob Sync + Max Macro Pads</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gate">
+    <div class="card">
+      <h1>neon ritual machine — synced knobs + macro pads</h1>
+      <p>
+        START once. Canvas: click/hold DRONE (release stops).<br>
+        <b>MIDI Learn:</b> click a knob label → wiggle a hardware knob → bound. From then on:
+        hardware moves the on-screen knob, and on-screen moves send the same CC out (if KNOB OUT is on).<br>
+        Windows: Ableton usually needs a virtual MIDI port to see browser MIDI (loopMIDI etc).
+      </p>
+      <button id="startBtn">START</button>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+  <canvas id="cv"></canvas>
+  <div id="ui"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
